@@ -1,0 +1,18 @@
+[
+  {
+    "keywords": ["112", "emergency", "urgent", "danger", "attack", "assault", "violence now"],
+    "answer": "If someone is in immediate danger, please contact real-world emergency help now. In India, 112 is the general emergency number. 181 can support women in distress. If a child is at risk, 1098 is important. I am not an emergency service, but I can help you think through what to say or what to carry."
+  },
+  {
+    "keywords": ["osc", "one stop centre", "sakhi centre"],
+    "answer": "A One Stop Centre can support women facing violence with counselling, police facilitation, medical and legal linkage, and temporary shelter support depending on the district. Local availability can differ, so please confirm with your district administration or women and child development office."
+  },
+  {
+    "keywords": ["pocso", "child abuse", "child marriage", "1098"],
+    "answer": "When a child is at risk, safety comes first. POCSO relates to protection of children from sexual offences. 1098 is an important child support helpline in India. This is general information only, so please verify the next step with Childline, a local OSC, legal aid, or a trusted child protection authority."
+  },
+  {
+    "keywords": ["dv act", "domestic violence", "protection order"],
+    "answer": "The Protection of Women from Domestic Violence Act provides civil remedies such as protection, residence, maintenance, and custody-related support pathways. Exact process can vary in practice, so please verify details with a protection officer, OSC counsellor, or legal aid service before taking action."
+  }
+]

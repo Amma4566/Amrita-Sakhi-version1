@@ -1,0 +1,7 @@
+node_modules/
+.env
+data/group_messages.csv
+data/user_profiles.json
+data/chat_states.json
+npm-debug.log
+.DS_Store
